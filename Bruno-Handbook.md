@@ -7,6 +7,8 @@
 Install and open bruno then you will see option to sign-up and login, sign-up by any account.
 Adjust settings according your ease.
 
+<br>
+
 ### 2) Import Tetrifox's workspace
 <img width="987" height="312" alt="image" src="https://github.com/user-attachments/assets/6c264823-6e2e-462d-9edf-4281e29e57ae" />
 
@@ -27,6 +29,8 @@ Adjust settings according your ease.
 
 **=> Now Open our Workspace , you may see all collections**
 
+<br>
+
 ### 3) Import Environment
 
 <img width="816" height="493" alt="image" src="https://github.com/user-attachments/assets/0173eb93-7a2c-4a9e-aec2-b0ee2674e951" />
@@ -46,6 +50,8 @@ Adjust settings according your ease.
 ### You are all set to test your first endpoint 🥳.
 
 Before we move forward let's compare Bruno and Postman
+
+<br>
 
 ### 4) Bruno vs Postman
 
@@ -91,6 +97,7 @@ Before we move forward let's compare Bruno and Postman
   </tr>
 </tbody></table>
 
+<br>
 
 ### 5) Git Operations
 
