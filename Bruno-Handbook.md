@@ -1,1 +1,55 @@
 **Welcome to the Bruno, A postman alternative**
+
+# Let's start with bruno
+### 1) Download the bruno with this link
+`https://www.usebruno.com/downloads`
+
+Install and open bruno then you will see option to sign-up and login, sign-up by any account.
+Adjust settings according your ease.
+
+### 2) Import Tetrifox's workspace
+<img width="987" height="312" alt="image" src="https://github.com/user-attachments/assets/6c264823-6e2e-462d-9edf-4281e29e57ae" />
+
+**=> Click on My Workspace and select import workspace**
+<br><br>
+<br>
+
+<img width="889" height="325" alt="image" src="https://github.com/user-attachments/assets/6476120c-a199-4aa4-911b-65859ed0af90" />
+
+
+<br>
+
+**=> Choose Git Repo. and paste this repo url to import our workspace**
+
+`https://github.com/Tetrifox/Bruno-Api-Testing.git`
+
+**=> Then it will asks for location to save that workspace. So, select a proper path.**
+
+**=> Now Open our Workspace , you may see all collections**
+
+### 3) Import Environment
+
+<img width="816" height="493" alt="image" src="https://github.com/user-attachments/assets/0173eb93-7a2c-4a9e-aec2-b0ee2674e951" />
+
+<br>
+
+**=> Now, import or create environment. You can create/import for particular collection or globally**
+
+**=> After you click on the import you have to upload a file which can be exported from postman**
+
+<br>
+
+<img width="647" height="618" alt="image" src="https://github.com/user-attachments/assets/e4cb3943-7398-41c9-877e-ef899fac8e1f" />
+
+**=> At bottom, You can see the option for add .env file. So, Add all of your secrets here.**
+
+### You are all set to test your first endpoint 🥳.
+
+Before we move forward let's compare Bruno and Postman
+
+### 4) Bruno vs Postman
+
+
+
+
+
