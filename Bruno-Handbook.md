@@ -96,21 +96,21 @@ Before we move forward let's compare Bruno and Postman
 
 => Click **Ctrl + T** it will open Terminal.
 
-=>Always pull latest updates before starting anything
+=>Always pull latest updates before starting anything <br>
  **`git pull`**
 
-=> Don't Forget to change branch for your assigned worked before you made any type of change
+=> Don't Forget to change branch for your assigned worked before you made any type of change <br>
 **`git checkout -b fix/quote/var-null`**
 
-=> Basic git commands
- **`git add . `**
- **`git commit -m "your message"`**
- **`git push`**
+=> Basic git commands <br>
+ **`git add . `** <br>
+ **`git commit -m "your message"`** <br>
+ **`git push`** 
 
-=> When there are some updates on main branch and you want that changes in your branch with your changes
- **`git checkout main`**
- **`git pull`**
- **`git checkout your-branch`**
- **`git rebase main`**
+=> When there are some updates on main branch and you want that changes in your branch with your changes <br>
+ **`git checkout main`** <br>
+ **`git pull`** <br>
+ **`git checkout your-branch`** <br>
+ **`git rebase main`** <br>
 
 =>Be careful with merge conflicts 🤧
