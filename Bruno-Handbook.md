@@ -52,4 +52,42 @@ Before we move forward let's compare Bruno and Postman
 
 
 
+<table class="tg"><thead>
+  <tr>
+    <th class="tg-0pky"></th>
+    <th class="tg-0lax"><span style="font-weight:bold">Postman</span></th>
+    <th class="tg-0lax"><span style="font-weight:bold">Bruno</span></th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax">Data Storage</td>
+    <td class="tg-0lax">Cloud</td>
+    <td class="tg-0lax">Local + Git</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Open Source</td>
+    <td class="tg-0lax">No</td>
+    <td class="tg-0lax">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Collaboration</td>
+    <td class="tg-0lax">Live Sync<br>Previously 3 members</td>
+    <td class="tg-0lax">Git Operations<br>Unlimited members</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Performance</td>
+    <td class="tg-0lax">Heavier</td>
+    <td class="tg-0lax">Lightweight and Faster</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"></td>
+    <td class="tg-0lax"></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"></td>
+    <td class="tg-0lax"></td>
+    <td class="tg-0lax"></td>
+  </tr>
+</tbody></table>
 
