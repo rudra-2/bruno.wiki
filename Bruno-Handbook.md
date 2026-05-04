@@ -23,7 +23,7 @@ Adjust settings according your ease.
 
 **=> Choose Git Repo. and paste this repo url to import our workspace**
 
-`https://github.com/Tetrifox/Bruno-Api-Testing.git`
+`https://github.com/Tetrifox/bruno.git`
 
 **=> Then it will asks for location to save that workspace. So, select a proper path.**
 
@@ -84,16 +84,6 @@ Before we move forward let's compare Bruno and Postman
     <td class="tg-0lax">Performance</td>
     <td class="tg-0lax">Heavier</td>
     <td class="tg-0lax">Lightweight and Faster</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
   </tr>
 </tbody></table>
 
